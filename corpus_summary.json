@@ -1,0 +1,327 @@
+[
+  {
+    "file": "A Lightweight Foundation Model for Fault Detection of Lithium-Ion Batteries.pdf",
+    "pages": 20,
+    "datasets": [
+      "TEP",
+      "PU",
+      "IMS"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "Academic Editor: JongHoon Kim Received: 7 July 2026 Revised: 29 July 2026 Accepted: 11 August 2026 Published: 14 August 2026 Copyright:© 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license. Article A Lightweight Foundation Model for Fault Detection of Lithium-Ion Batteries Jinbo Long 1, Jialin Wu 2, Long Gao 1,*, Zhiyu Jia 1, Zhaoyang Zeng 1 and Heng Li 2,* 1 China Aero Polytechnical Establishment, Beijing 100028, China; longjb@avic.com (J.L.); jiazy008@avic.com (Z.J.); zengzy003@avic.com (Z.Z.) 2 School of Electronic Information, Central South University, Changsha 410075, China; 8206230726@csu.edu.cn *Correspondence: gaol056@avic.com (L.G.); liheng@csu.edu.cn (H.L.) Abstract For lithium-ion batteries, reliable fault detection for charging voltage is essential for op- erational safety and thermal failure prevention. However, existing battery monitori"
+  },
+  {
+    "file": "A Novel Self-Supervised Representation Learning Framework Based on Time-Frequency Alignment and Interaction for Mechanical Fault Diagnosis.pdf",
+    "pages": 16,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "XJTU",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "Edge"
+    ],
+    "text_snippet": "Knowledge-Based Systems 295 (2024) 111846 Available online 27 April 2024 0950-7051/© 2024 Elsevier B.V. All rights reserved. A novel self-supervised representation learning framework based on  time-frequency alignment and interaction for mechanical fault diagnosis  Daxing Fu a, Jie Liu c, Hao Zhong a, Xin Zhang a,b,*, Fan Zhang d  a School of Mechanical Science and Engineering, Huazhong University of Science and Technology, Wuhan, PR China  b Department of Mechanical and Aerospace Engineering, The Hong Kong University of Science and Technology, Hong Kong, PR China  c School of Civil and Hydraulic Engineering, Huazhong University of Science and Technology, Wuhan, PR China  d Department of Mathematics, The Hong Kong University of Science and Technology, Hong Kong, PR China    ARTICLE INFO   Keywords:  Fault diagnosis  Self-supervised learning  Time-frequency alignment  Time-frequency interaction  Transformers  ABSTRACT   Recently, supervised learning methods for intelligent mechanical fa"
+  },
+  {
+    "file": "BearingFM- Towards a foundation model for bearing fault diagnosis.pdf",
+    "pages": 10,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "MFPT",
+      "CWRU",
+      "PU",
+      "Paderborn"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "Int. J. Production Economics 275 (2024) 109319 Available online 28 June 2024 0925-5273/© 2024 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies. Contents lists available at ScienceDirect International Journal of Production Economics journal homepage: www.elsevier.com/locate/ijpe BearingFM: Towards a foundation model for bearing fault diagnosis by domain knowledge and contrastive learning Zou Lai a, Chen Yangb,∗, Shulin Lanc,∗∗, Lihui Wangd, Weiming Shene, Liehuang Zhub a School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China b School of Cyberspace Science and Technology, Beijing Institute of Technology, Beijing, China c School of Economics and Management, University of Chinese Academy of Science, Beijing, China d Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, Sweden e State Key Lab of Digital Manufacturing Equipment and Technology, Huazhong Unive"
+  },
+  {
+    "file": "ChatGPT-like Large-Scale Foundation Models for Prognostics and Health Management- A Survey and Roadmaps.pdf",
+    "pages": 18,
+    "datasets": [
+      "TEP",
+      "PU",
+      "IMS"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "Edge"
+    ],
+    "text_snippet": "Reliability Engineering and System Safety 243 (2024) 109850 Available online 24 November 2023 0951-8320/© 2023 Elsevier Ltd. All rights reserved. ChatGPT-like large-scale foundation models for prognostics and health  management: A survey and roadmaps☆  Yan-Fu Li a,b, Huan Wang a,b,*, Muxia Sun a,b  a Department of Industrial Engineering, Tsinghua University, Beijing 100084, China  b Institute for Quality and Reliability, Tsinghua University, Beijing 100084, China    ARTICLE INFO   Keywords:  Prognostics and health management  Fault diagnosis  Large-scale foundation model  Representation learning  ABSTRACT   PHM technology is vital in industrial production and maintenance, identifying and predicting potential equip- ment failures and damages. This enables proactive maintenance measures to be implemented, improving  equipment reliability and reducing production costs. Recently, artificial intelligence (AI)-based PHM methods  have made remarkable achievements, and it is widely used in var"
+  },
+  {
+    "file": "Cross-dataset battery life forecasting with time-series foundation models.pdf",
+    "pages": 19,
+    "datasets": [
+      "TEP",
+      "PU",
+      "IMS"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "  Contents lists available at ScienceDirect Energy and AI journal homepage: www.elsevier.com/locate/egyai   Cross-dataset battery life forecasting with time-series foundation models:  From zero-shot to prefix-adapted Lu Zhang a,b  , Demba Diallo c  , Claude Delpha b  , Mohamed Benbouzid a  ,∗ a University of Brest, UMR CNRS 6027 IRDL, 29238 Brest, France b Université Paris Saclay, CNRS, CentraleSupélec, L2S, 91192 Gif  sur Yvette, France c Université Paris Saclay, CentraleSupélec, CNRS, GeePs, 91192 Gif  sur Yvette, France H I G H L I G H T S • Capacity-only LiB RUL forecasting using  TimesFM foundation models. • A unified 3×2 protocol evaluates zero- shot and transfer adaptation. • Cross-dataset forecasting evaluated on  four public LiB benchmarks. • Sensitivity analysis confirms stable trends  across prefix ratios. • Source adaptation helps; cross-dataset  transfer remains challenging.  G R A P H I C A L  A B S T R A C T A R T I C L E  I N F O Keywords: Capacity forecasting Cross-dat"
+  },
+  {
+    "file": "Exploring prior-structured low-rank adaptation for predictive maintenance.pdf",
+    "pages": 10,
+    "datasets": [
+      "TEP",
+      "PU",
+      "Paderborn",
+      "C-MAPSS"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "Chinese Journal of Mechanical Engineering 39 (2026) 100298 Contents lists available at ScienceDirect Chinese Journal of Mechanical Engineering journal homepage: www.keaipublishing.com/en/journals/cjme/ Exploring prior-structured low-rank adaptation for predictive maintenance  based on time series foundation model Dongpeng Lia,b, Jing Liuc, Jiaxian Chenc, Zhuyun Chend, Guolin Hec, Pai Zhengb,   Xuning Zhangc,⁎ , Weihua Lic,⁎ a Shien-Ming Wu School of Intelligent Engineering, South China University of Technology, Guangzhou 511441, China  b Department of Industrial and Systems Engineering, The Hong Kong Polytechnic University, China  c School of Mechanical and Automotive Engineering, South China University of Technology, Guangzhou 510640, China  d School of ElectroMechanical Engineering, Guangdong University of Technology, Guangzhou 510006, China  ARTICLE INFO Keywords:  Time series foundation model LoRA Domain priors Fault diagnosis Remaining useful life Predictive maintenance ABSTRACT P"
+  },
+  {
+    "file": "FISHER- A Foundation Model for Multi-Modal.pdf",
+    "pages": 13,
+    "datasets": [
+      "ToyADMOS",
+      "TEP",
+      "MIMII",
+      "CWRU",
+      "PU"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "FLOP",
+      "RTX",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS, VOL. XX, NO. XX, XXXX 1 FISHER: A Foundation Model for Multi-Modal Industrial Signal Comprehensive Representation Pingyi Fan,Senior Member, IEEE,Anbai Jiang, Shuwei Zhang, Xinhu Zheng, Zhiqiang Lv,Member, IEEE, Bing Han, Wenrui Liang,Student Member, IEEE,Junjie Li, Wei-Qiang Zhang,Senior Member, IEEE, Y anmin Qian,Senior Member, IEEE,Xie Chen,Senior Member, IEEE,and Jia Liu,Member, IEEE Abstract— Industrial signal analysis is hindered by se- vere data heterogeneity, which we characterize as the M5 problem. Existing solutions rely on specialized models that lack robustness and scalability, while large-scale pre- training has rarely been investigated in this area. In this work, we derive a prioritized roadmap for the M5 prob- lem and propose FISHER, a F oundation model for multi- modal Industrial Signal compreHEnsive Representation. To address the foremost multi-sampling-rate problem, FISHER utilizes a novel sub-band modeling approach that tre"
+  },
+  {
+    "file": "Failure mechanism-driven multi-adversarial domain transfer learning for rolling bearing fault diagnosis.pdf",
+    "pages": 17,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "Paderborn",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "Edge"
+    ],
+    "text_snippet": "Contents lists available at ScienceDirect Results in Engineering   journal homepage: www.sciencedirect.com/journal/results-in-engineering Research paper Failure mechanism-driven multi-adversarial domain transfer learning for  rolling bearing fault diagnosis ZhihuiZhang a, , ZhidanZhong a,b, ,∗, ZheLi a, WentaoMao c, , YunhaoCui a a School of Mechanical and Electrical Engineering, Henan University of Science and Technology, No. 48, Xiyuan Road, Zhengzhoulu Sub-district, Luoyang, 471003,  Henan, China b Henan Collaborative Innovation Center for High-end Bearings, No. 48, Xiyuan Road, Zhengzhoulu Sub-district, Luoyang, 471003, Henan, China c School of Computer and Information Engineering, Henan Normal University, No. 46, Jianshe East Road, Xinxiang, 453007, Henan, China A R T I C L E I N F O A B S T R A C T  Keywords: Rolling bearing Domain transfer learning Multi-adversarial networks Simulated vibration signals Data consistency The fault diagnosis of rolling bearings is crucial for ensur"
+  },
+  {
+    "file": "Foundation model-based federated learning for machine fault diagnosis.pdf",
+    "pages": 12,
+    "datasets": [
+      "IMS",
+      "XJTU",
+      "SEU",
+      "CWRU",
+      "PU",
+      "Paderborn"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "Chinese Journal of Mechanical Engineering 39 (2026) 100233 Contents lists available at ScienceDirect Chinese Journal of Mechanical Engineering journal homepage: www.keaipublishing.com/en/journals/cjme/ Foundation model-based federated learning for machine fault diagnosis Wenjun Suna,b, Ruqiang Yanb,c,⁎ , Ruibing Jind,⁎⁎ , Rui Zhaoe, Zhenghua Chend a School of Artificial Intelligence, Nanjing Agricultural University, Nanjing 211800, China  b School of Instrument Science and Engineering, Southeast University, Nanjing 210096, China  c School of Mechanical Engineering, Xi’an Jiaotong University, Xi’an 710049, China  d Institute for Infocomm Research, Agency for Science, Technology and Research (A⁎STAR), 639798, Singapore  e Company of Pluang, 049145, Singapore  ARTICLE INFO Keywords:  Data heterogeneity Fault diagnosis Federated learning Foundation model Multimodal ABSTRACT Federated learning (FL) facilitates multiple enterprises to jointly train a powerful global model for machine fault  "
+  },
+  {
+    "file": "Multi-Modal Self-Supervised Learning for Cross-Domain One-Shot Bearing Fault Diagnosis.pdf",
+    "pages": 6,
+    "datasets": [
+      "SEU",
+      "PU",
+      "IMS"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "Edge"
+    ],
+    "text_snippet": "IFAC PapersOnLine 58-4 (2024) 746–751 ScienceDirect Available online at www.sciencedirect.com 2405-8963 Copyright © 2024 The Authors. This is an open access article under the CC BY-NC-ND license. Peer review under responsibility of International Federation of Automatic Control. 10.1016/j.ifacol.2024.07.309 10.1016/j.ifacol.2024.07.309 2405-8963 Copyright © 2024 The Authors. This is an open access article under the CC BY-NC-ND license   (https://creativecommons.org/licenses/by-nc-nd/4.0/) Multi-Modal Self-Supervised Learning for Cross-Domain One-Shot Bearing Fault Diagnosis Xiaohan Chen ∗,∗∗ Yihao Xue ∗,∗∗ Mengjie Huang ∗∗∗ Rui Y ang∗ ∗ School of Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou 215123, China. ∗∗ Department of Electrical Engineering and Electronics, University of Liverpool, Liverpool L69 3BX, United Kingdom. ∗∗∗ Design School, Xi’an Jiaotong-Liverpool University, Suzhou 215123, China. Abstract: Deep learning methods have achieved impressive results in bea"
+  },
+  {
+    "file": "NeurIPS-2024-the-elephant-in-the-room-towards-a-reliable-time-series-anomaly-detection-benchmark-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "pages": 31,
+    "datasets": [
+      "TEP",
+      "IMS",
+      "WADI",
+      "SWaT",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark Qinghua Liu and John Paparrizos Department of Computer Science and Engineering The Ohio State University {liu.11085,paparrizos.1}@osu.edu Abstract Time-series anomaly detection is a fundamental task across scientific fields and industries. However, the field has long faced the “elephant in the room:” critical issues including flawed datasets, biased evaluation measures, and inconsistent benchmarking practices that have remained largely ignored and unaddressed. We introduce the TSB-AD to systematically tackle these issues in the following three aspects: (i) Dataset Integrity: with 1070 high-quality time series from a diverse collection of 40 datasets (doubling the size of the largest collection and four times the number of existing curated datasets), we provide the first large-scale, heteroge- neous, meticulously curated dataset that combines the effort of human perception and model interpretation; (ii)"
+  },
+  {
+    "file": "Real-IAD Variety- Pushing Industrial Anomaly Detection Dataset to a Modern Era.pdf",
+    "pages": 11,
+    "datasets": [
+      "SEU",
+      "TEP",
+      "PU",
+      "IMS"
+    ],
+    "hardware_terms": [
+      "Edge"
+    ],
+    "text_snippet": "Contents lists available at ScienceDirect Pattern Recognition journal homepage: www.elsevier.com/locate/pr Real-IAD Variety: Pushing Industrial Anomaly Detection Dataset to a  Modern Era  Wenbing Zhu  a,b,1, Chengjie Wang  c,d,1, Bin-Bin Gao  c,1, Jiangning Zhang  c,  Guannan Jiang  e, Jie Hu  f, Zhenye Gan  c, Lidong Wang  a, Ziqing Zhou  a,  Jianghui Zhang  g, Linjie Cheng  a, Yurui Pan  a, Bo Peng  g, Mingmin Chi  a,∗,  Lizhuang Ma  d a College of Computer Science and Artiﬁcial Intelligence, Fudan University, Shanghai, China b Rongcheer Co., Ltd., Suzhou, China c Youtu Lab, Tencent, Shenzhen, China d School of Computer Science, Shanghai Jiao Tong University, Shanghai, China e Department of Computer Science, City University of Hong Kong, Hong Kong, China f Electrical and Computer Engineering, National University of Singapore, Singapore g School of Information Science, Shanghai Ocean University, Shanghai, China a r t i c l e  i n f o Keywords: Multi-Class unsupervised learning Zero-Sh"
+  },
+  {
+    "file": "RmGPT_A_Foundation_Model_With_Generative_Pretrained_Transformer_for_Fault_Diagnosis_and_Prognosis_in_Rotating_Machinery.pdf",
+    "pages": 12,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "CWRU",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "FLOP",
+      "RTX",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "41562 IEEE INTERNET OF THINGS JOURNAL, VOL. 12, NO. 20, 15 OCTOBER 2025 RmGPT: A Foundation Model With Generative Pretrained Transformer for Fault Diagnosis and Prognosis in Rotating Machinery Yilin Wang , Yifei Yu , Kong Sun, Peixuan Lei, Yuxuan Zhang , Enrico Zio , Fellow, IEEE, Aiguo Xia, and Yuanxiang Li Abstract—In industry, the reliability of rotating machinery is critical for production efﬁciency and safety. Current methods of prognostics and health management (PHM) often rely on task- speciﬁc models, which face signiﬁcant challenges in handling diverse datasets with varying signal characteristics, fault modes and operating conditions. Inspired by advancements in generative pretrained models, we propose RmGPT, a uniﬁed model for diagnosis and prognosis tasks. RmGPT introduces a novel generative token-based framework, incorporating Signal Tokens, Prompt Tokens, Time-Frequency Task Tokens, and Fault Tokens to handle heterogeneous data within a uniﬁed model architecture. We leverag"
+  },
+  {
+    "file": "Self-supervised pretraining via contrast learning for intelligent incipient fault.pdf",
+    "pages": 12,
+    "datasets": [
+      "TEP",
+      "IMS",
+      "PRONOSTIA",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "Edge"
+    ],
+    "text_snippet": "Reliability Engineering and System Safety 218 (2022) 108126 Available online 14 October 2021 0951-8320/© 2021 Elsevier Ltd. All rights reserved. Contents lists available at ScienceDirect Reliability Engineering and System Safety journal homepage: www.elsevier.com/locate/ress Self-supervised pretraining via contrast learning for intelligent incipient fault detection of bearings Yifei Ding, Jichao Zhuang, Peng Ding, Minping Jia∗ School of Mechanical Engineering, Southeast University, Nanjing 211189, PR China A R T I C L E I N F O Keywords: Incipient fault detection Prognostic and health management Fault diagnosis Self-supervised pretraining Unsupervised learning Data augmentation A B S T R A C T Data-driven approaches for prognostic and health management (PHM) increasingly rely on massive historical data, yet annotations are expensive and time-consuming. Learning approaches that utilize semi-labeled or unlabeled data are becoming increasingly popular. In this paper, a self-supervised pre"
+  },
+  {
+    "file": "Survey_on_Foundation_Models_for_Prognostics_and_Health_Management_in_Industrial_Cyber-Physical_Systems.pdf",
+    "pages": 17,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "MFPT",
+      "C-MAPSS",
+      "CWRU",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "264 IEEE TRANSACTIONS ON INDUSTRIAL CYBER-PHYSICAL SYSTEMS, VOL. 2, 2024 Survey on Foundation Models for Prognostics and Health Management in Industrial Cyber-Physical Systems Ruonan Liu , Senior Member, IEEE , Quanhu Zhang ,T eH a n , Member, IEEE , Boyuan Y ang , Member, IEEE , Weidong Zhang , Senior Member, IEEE , Shen Yin , Fellow, IEEE, and Donghua Zhou , Fellow, IEEE Abstract— Industrial Cyber-Physical Systems (ICPS) inte- grating disciplines such as computer science, communica- tion technology, and engineering, have become a crucial component of modern manufacturing and industry. How- ever, ICPS faces numerous challenges during long-term operation, including equipment faults, performance degra- dation, and security threats, etc. To achieve efﬁcient main- tenance and management, prognostics and health manage- ment (PHM) has been widely applied in the critical tasks of ICPS such as fault prediction, health monitoring, and main- tenance decision-making. The emergence of large-scale"
+  },
+  {
+    "file": "TF-ProFM_Prototype-Based_TimeFrequency_Foundation_Model_for_Generalizable_Industrial_Bearing_Fault_Diagnosis.pdf",
+    "pages": 11,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "XJTU",
+      "MFPT",
+      "CWRU",
+      "PU"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "5898 IEEE TRANSACTIONS ON INDUSTRIAL INFORMA TICS, VOL. 22, NO. 7, JUL Y 2026 TF-ProFM: Prototype-Based Time–Frequency Foundation Model for Generalizable Industrial Bearing Fault Diagnosis Songyan Pi , Bojian Chen , Graduate Student Member, IEEE, Xinmin Zhang , Member, IEEE, and Zhihuan Song Abstract— The development of generalizable foundation models for intelligent bearing fault diagnosis is critical for modern industrial systems, yet it is severely hindered by the challenge of handling multisource, heterogeneous data. Existing methods often struggle to adapt to varying oper- ating conditions and diverse signal characteristics. To ad- dress this issue, we propose a novel prototype-based time– frequency foundation model (TF-ProFM) that leverages self- supervised pretraining and few-shot ﬁne-tuning. TF-ProFM features a time–frequency embedding module that uses random patching and local fast Fourier transform to pro- cess diverse signals into uniﬁed spectral representations. For pretrai"
+  },
+  {
+    "file": "Transfer Learning Algorithms for Bearing Remaining Useful Life Prediction- A Comprehensive Review from an Industrial Application Perspective.pdf",
+    "pages": 20,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "PRONOSTIA",
+      "XJTU",
+      "CWRU",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "Edge"
+    ],
+    "text_snippet": "Mechanical Systems and Signal Processing 193 (2023) 110239 Available online 7 March 2023 0888-3270/© 2023 Elsevier Ltd. All rights reserved. Invited Review Paper  Transfer learning algorithms for bearing remaining useful life  prediction: A comprehensive review from an industrial  application perspective  Jiaxian Chen a, Ruyi Huang a,b,*, Zhuyun Chen b,c, Wentao Mao d, Weihua Li a,b,c,*  a Shien-Ming Wu School of Intelligent Engineering, South China University of Technology, Guangzhou 511442, China  b PazhouLab, Guangdong Artificial Intelligence and Digital Economy Laboratory, Guangzhou 510335, China  c School of Mechanical and Automotive Engineering, South China University of Technology, Guangzhou 510640, China  d School of Computer and Information Engineering, Henan Normal University, Xinxiang 453007, China    ARTICLE INFO   Communicated by Dong Wang   Keywords:  Remaining useful life prediction  Transfer learning  Prognostics and health management  Domain adaptation  Rolling bearing"
+  },
+  {
+    "file": "UniFault- A Fault Diagnosis Foundation Model from Bearing Data.pdf",
+    "pages": 16,
+    "datasets": [
+      "IMS",
+      "TEP",
+      "PRONOSTIA",
+      "XJTU",
+      "MFPT",
+      "SEU",
+      "CWRU",
+      "PU",
+      "Paderborn"
+    ],
+    "hardware_terms": [
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "UniFault: A Fault Diagnosis Foundation Model from Bearing Data Emadeldeen Eldelea,b, Mohamed Ragabd, Xu Qingb, Edward b, Zhenghua Chenb,c, Min Wub,∗, Xiaoli Lib,c,e and Jay Leef aDepartment of Computer Science, Khalifa University, Abu Dhabi, 127788, UAE bInstitute for Infocomm Research, A*STAR, Singapore, 138632, Singapore cCentre for Frontier AI Research, A*STAR, Singapore, 138632, Singapore dPropulsion and Space Research Center, Technology Innovation Institute, Abu Dhabi, 9639, UAE eCollege of Computing and Data Science, Nanyang Technological University, Singapore, 639798, Singapore fCenter for Industrial Artificial Intelligence, Department of Mechanical Engineering, A. James Clark School of Engineering, University of Maryland, Maryland, 20742, United States of America ARTICLE INFO Keywords: Fault Diagnosis Foundation Model Time Series Few-shot Learning Contrastive Learning Transformer ABSTRACT Machine fault diagnosis (FD) is a critical task for predictive maintenance, enabling early"
+  },
+  {
+    "file": "Using_Time_Series_Foundation_Models_for_Few-Shot_R.pdf",
+    "pages": 27,
+    "datasets": [
+      "TEP",
+      "IMS",
+      "C-MAPSS",
+      "PU",
+      "SEU"
+    ],
+    "hardware_terms": [
+      "RTX",
+      "ARM",
+      "GPU",
+      "Edge"
+    ],
+    "text_snippet": "Computer Modeling in Engineering & Sciences echT PressScience Doi:10.32604/cmes.2025.065461 ARTICLE UsingTimeSeriesFoundationModelsforFew-ShotRemainingUsefulLife PredictionofAircraftEngines RicardoDintén* andMartaZorrilla ComputerEngineeringandElectronicsDepartment,FacultyofSciences,UniversityofCantabria,Santander,39005,Spain *CorrespondingAuthor:RicardoDintén.Email:ricardo.dinten@unican.es Received:13March2025;Accepted:26June2025;Published:31July2025 ABSTRACT: Predictive maintenance often involves imbalanced multivariate time series datasets with scarce failure events,posingchallengesformodeltrainingduetothehighdimensionalityofthedataandtheneedfordomain-specific preprocessing,whichfrequentlyleadstothedevelopmentoflargeandcomplexmodels.InspiredbythesuccessofLarge Language Models (LLMs), transformer-based foundation models have been developed for time series (TSFM). These modelshavebeenproventoreconstructtimeseriesinazero-shotmanner,beingabletocapturedifferentpatternsthat effectively ch"
+  }
+]
