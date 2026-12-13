@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <rect width="1200" height="480" fill="#FBF7EE"/>
+  <text x="600" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#18181B" text-anchor="middle">Empirical Corpus Distribution Across 19 Audited Studies</text>
+
+  <!-- Panel 1: Generalization Ladder -->
+  <g transform="translate(40, 75)">
+    <rect x="0" y="0" width="355" height="365" rx="12" fill="#FFFDF8" stroke="#18181B" stroke-width="2.5"/>
+    <text x="177" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#18181B" text-anchor="middle">Generalization Ladder (G1–G6)</text>
+    <!-- Bars -->
+    <text x="24" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G1 (Temporal)</text>
+    <rect x="135" y="63" width="52" height="22" rx="4" fill="#93C5FD" stroke="#18181B" stroke-width="1.5"/>
+    <text x="195" y="79" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">3 (15.8%)</text>
+
+    <text x="24" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G2 (Same Rig)</text>
+    <rect x="135" y="113" width="145" height="22" rx="4" fill="#DC2626" stroke="#18181B" stroke-width="1.5"/>
+    <text x="288" y="129" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">11 (57.9%)</text>
+
+    <text x="24" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G3 (New Unit)</text>
+    <rect x="135" y="163" width="18" height="22" rx="4" fill="#60A5FA" stroke="#18181B" stroke-width="1.5"/>
+    <text x="162" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">1 (5.3%)</text>
+
+    <text x="24" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G4 (Ext. Site)</text>
+    <rect x="135" y="213" width="68" height="22" rx="4" fill="#2563EB" stroke="#18181B" stroke-width="1.5"/>
+    <text x="211" y="229" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">4 (21.1%)</text>
+
+    <text x="24" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G5 (Cross-Asset)</text>
+    <rect x="135" y="263" width="4" height="22" rx="2" fill="#E4E4E7" stroke="#18181B" stroke-width="1.5"/>
+    <text x="148" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">0 (0.0%)</text>
+
+    <text x="24" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">G6 (Live Stream)</text>
+    <rect x="135" y="313" width="4" height="22" rx="2" fill="#E4E4E7" stroke="#18181B" stroke-width="1.5"/>
+    <text x="148" y="329" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">0 (0.0%)</text>
+  </g>
+
+  <!-- Panel 2: Edge Realism -->
+  <g transform="translate(422, 75)">
+    <rect x="0" y="0" width="355" height="365" rx="12" fill="#FFFDF8" stroke="#18181B" stroke-width="2.5"/>
+    <text x="177" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#18181B" text-anchor="middle">Edge &amp; Systems Realism (E0–E5)</text>
+
+    <text x="24" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">E0 (No Data)</text>
+    <rect x="135" y="80" width="68" height="24" rx="4" fill="#FDE68A" stroke="#18181B" stroke-width="1.5"/>
+    <text x="211" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">4 (21.1%)</text>
+
+    <text x="24" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">E1 (Server GPU)</text>
+    <rect x="135" y="145" width="136" height="24" rx="4" fill="#D97706" stroke="#18181B" stroke-width="1.5"/>
+    <text x="279" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">8 (42.1%)</text>
+
+    <text x="24" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">E2/E3 (Edge)</text>
+    <rect x="135" y="210" width="118" height="24" rx="4" fill="#059669" stroke="#18181B" stroke-width="1.5"/>
+    <text x="261" y="227" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">7 (36.8%)</text>
+
+    <text x="24" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">E4/E5 (Pilot)</text>
+    <rect x="135" y="275" width="4" height="24" rx="2" fill="#E4E4E7" stroke="#18181B" stroke-width="1.5"/>
+    <text x="148" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">0 (0.0%)</text>
+  </g>
+
+  <!-- Panel 3: Operational Reliability -->
+  <g transform="translate(804, 75)">
+    <rect x="0" y="0" width="355" height="365" rx="12" fill="#FFFDF8" stroke="#18181B" stroke-width="2.5"/>
+    <text x="177" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#18181B" text-anchor="middle">Operational Reliability (R0–R4)</text>
+
+    <text x="24" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">R0 (Acc Only)</text>
+    <rect x="135" y="80" width="52" height="24" rx="4" fill="#FCA5A5" stroke="#18181B" stroke-width="1.5"/>
+    <text x="195" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">3 (15.8%)</text>
+
+    <text x="24" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">R1 (Noise)</text>
+    <rect x="135" y="145" width="145" height="24" rx="4" fill="#7C3AED" stroke="#18181B" stroke-width="1.5"/>
+    <text x="288" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">9 (47.4%)</text>
+
+    <text x="24" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">R2 (Calib/Open)</text>
+    <rect x="135" y="210" width="118" height="24" rx="4" fill="#2563EB" stroke="#18181B" stroke-width="1.5"/>
+    <text x="261" y="227" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">7 (36.8%)</text>
+
+    <text x="24" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#18181B">R3/R4 (Abstain)</text>
+    <rect x="135" y="275" width="4" height="24" rx="2" fill="#E4E4E7" stroke="#18181B" stroke-width="1.5"/>
+    <text x="148" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">0 (0.0%)</text>
+  </g>
+</svg>
